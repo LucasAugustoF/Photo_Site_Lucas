@@ -1,0 +1,17 @@
+body {
+    font-family: "Outfit", sans-serif;
+}
+img {
+    width: 30%;
+    margin: 1.6%;
+}
+
+nav {
+    text-transform: uppercase;
+    border-bottom: 2px solid #f1f1f1;
+    width: 30%;
+    margin-left: 1.6%;
+    padding: 20px 0;
+    font-weight: 700;
+    font-size: 25px;
+}
